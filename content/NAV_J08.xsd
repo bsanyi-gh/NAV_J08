@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <schema xmlns="http://www.w3.org/2001/XMLSchema"
         xmlns:meta="https://api.nav.gov.hu/definitions/form_xsd_metaschema/1.0"
-        xmlns:tns="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_J08/1.20.0"
+        xmlns:tns="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_J08/1.21.0"
         xmlns:xs="http://www.w3.org/2001/XMLSchema"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-        targetNamespace="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_J08/1.20.0">
+        targetNamespace="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_J08/1.21.0">
    <import namespace="https://api.nav.gov.hu/definitions/form_xsd_metaschema/1.0"
            schemaLocation="form_xsd_metaschema.xsd"/>
    <element name="Doc_NAV_J08"
@@ -900,20 +900,6 @@
          <documentation>Egyedi lánc eleme elől</documentation>
       </annotation>
       <all>
-         <element name="Field_0BXXXXB0004PA"
-                  minOccurs="0"
-                  meta:metaType="FieldMetaType">
-            <annotation>
-               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Lapszám: (ZACIFELH.TET.LAPSZAM)</documentation>
-            </annotation>
-            <simpleType>
-               <restriction base="string">
-                  <minLength value="1"/>
-                  <maxLength value="4"/>
-                  <pattern value="[0-9]+"/>
-               </restriction>
-            </simpleType>
-         </element>
          <element name="Field_0BXXXXC001A"
                   minOccurs="1"
                   meta:metaType="FieldMetaType">
@@ -1093,20 +1079,6 @@
          <documentation>Egyedi lánc eleme elől</documentation>
       </annotation>
       <all>
-         <element name="Field_0CXXXXB0004QA"
-                  minOccurs="0"
-                  meta:metaType="FieldMetaType">
-            <annotation>
-               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Lapszám: (ZACIFELH.TET.LAPSZAM2)</documentation>
-            </annotation>
-            <simpleType>
-               <restriction base="string">
-                  <minLength value="1"/>
-                  <maxLength value="4"/>
-                  <pattern value="[0-9]+"/>
-               </restriction>
-            </simpleType>
-         </element>
          <element name="Field_0BXXXXC001A"
                   minOccurs="1"
                   meta:metaType="FieldMetaType">
@@ -1260,20 +1232,6 @@
          <documentation>Egyedi lánc eleme elől</documentation>
       </annotation>
       <all>
-         <element name="Field_0DXXXXB0004RA"
-                  minOccurs="0"
-                  meta:metaType="FieldMetaType">
-            <annotation>
-               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Lapszám: (ZACIFELH.TET.LAPSZAM3)</documentation>
-            </annotation>
-            <simpleType>
-               <restriction base="string">
-                  <minLength value="1"/>
-                  <maxLength value="4"/>
-                  <pattern value="[0-9]+"/>
-               </restriction>
-            </simpleType>
-         </element>
          <element name="Field_0DXXXXC003A"
                   minOccurs="1"
                   meta:metaType="FieldMetaType">
@@ -1419,20 +1377,6 @@
          <documentation>Egyedi lánc eleme elől</documentation>
       </annotation>
       <all>
-         <element name="Field_0EXXXXB0004PA"
-                  minOccurs="0"
-                  meta:metaType="FieldMetaType">
-            <annotation>
-               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Lapszám: (ZACIFELH.TET.LAPSZAM4)</documentation>
-            </annotation>
-            <simpleType>
-               <restriction base="string">
-                  <minLength value="1"/>
-                  <maxLength value="4"/>
-                  <pattern value="[0-9]+"/>
-               </restriction>
-            </simpleType>
-         </element>
          <element name="Field_0EXXXXC001A"
                   minOccurs="1"
                   meta:metaType="FieldMetaType">
@@ -1538,20 +1482,6 @@
             <simpleType>
                <restriction base="string">
                   <enumeration value="P05"/>
-               </restriction>
-            </simpleType>
-         </element>
-         <element name="Field_0FXXXXB50117A"
-                  minOccurs="0"
-                  meta:metaType="FieldMetaType">
-            <annotation>
-               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Lapszám: (LAPSZAMP05)</documentation>
-            </annotation>
-            <simpleType>
-               <restriction base="string">
-                  <minLength value="1"/>
-                  <maxLength value="4"/>
-                  <pattern value="[0-9]+"/>
                </restriction>
             </simpleType>
          </element>
